@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cerrajería Apex | Seguridad Artesanal</title>
+    
+    <!-- Fuentes -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+    
+    <!-- CSS en orden estricto -->
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/animations.css">
+
+    <!-- Three.js CDN -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js" defer></script>
+    
+    <!-- JS en orden estricto -->
+    <script src="js/scene.js" defer></script>
+    <script src="js/interactions.js" defer></script>
+    <script src="js/forms.js" defer></script>
+</head>
+<body>
+    <div id="scroll-progress"></div>
+    
+    <div class="canvas-container">
+        <canvas id="bg-canvas"></canvas>
+        <div class="vignette"></div>
+    </div>
+
+    <nav class="main-nav">
+        <div class="nav-content">
+            <div class="logo">
+                <span class="logo-icon">🗝</span>
+                <span class="logo-text">APEX</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#servicios">Servicios</a></li>
+                <li><a href="#casos">Casos</a></li>
+                <li><a href="#precios">Precios</a></li>
+                <li><a href="#faq">FAQ</a></li>
+            </ul>
+            <a href="#contacto" class="btn btn-nav">Llamar Ahora</a>
+        </div>
+    </nav>
+
+    <main>
+        <!-- HERO -->
+        <section class="hero">
+            <div class="container text-center">
+                <span class="badge reveal">Atención 24/7 · Respuesta en 15 min</span>
+                <h1 class="reveal">El arte de lo <em>infranqueable</em>.</h1>
+                <p class="lead reveal">Cerrajería de alta seguridad para residencias y comercios. Desde aperturas de emergencia hasta la instalación de sistemas acorazados. Tu tranquilidad no admite atajos.</p>
+                
+                <form class="inline-form reveal" id="hero-form">
+                    <input type="email" placeholder="Tu correo para presupuesto rápido" required>
+                    <button type="submit" class="btn btn-primary">Solicitar Presupuesto</button>
+                </form>
+                <div class="meta reveal">Presupuesto sin cargo · Sin compromiso · Absoluta reserva</div>
+                
+                <div class="stats-row reveal">
+                    <div class="stat">
+                        <span class="stat-number">5.000+</span>
+                        <span class="stat-label">Aperturas exitosas</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">24/7</span>
+                        <span class="stat-label">Disponibilidad</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">4.9/5</span>
+                        <span class="stat-label">Rating clientes</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">15 Años</span>
+                        <span class="stat-label">De experiencia</span>
+                    </div>
+                </div>
+            </div>
+            <div class="scroll-hint reveal">
+                <span class="mouse"></span>
+            </div>
+        </section>
+
+        <!-- SERVICIOS -->
+        <section id="servicios" class="services">
+            <div class="container">
+                <h2 class="section-title reveal">Dominio absoluto del <em>acceso</em></h2>
+                <div class="grid-6">
+                    <div class="topic-card reveal">
+                        <div class="card-icon">🔓</div>
+                        <h3>Aperturas Urgentes</h3>
+                        <p>Técnicas no destructivas para recuperar tu acceso en minutos.</p>
+                        <div class="card-meta">Residencial · Automotor</div>
+                    </div>
+                    <div class="topic-card reveal">
+                        <div class="card-icon">🔒</div>
+                        <h3>Cambio de Bombines</h3>
+                        <p>Actualización a cilindros antibumping, antiganzúa y antitaladro.</p>
+                        <div class="card-meta">Seguridad Alta · 30 min</div>
+                    </div>
+                    <div class="topic-card reveal">
+                        <div class="card-icon">🚪</div>
+                        <h3>Puertas Acorazadas</h3>
+                        <p>Instalación de marcos y hojas con nivel de certificación europea.</p>
+                        <div class="card-meta">Estructural · 1 día</div>
+                    </div>
+                    <div class="topic-card reveal">
+                        <div class="card-icon">🛡</div>
+                        <h3>Escudos Magnéticos</h3>
+                        <p>Protección física impenetrable para la bocallave de tu cilindro.</p>
+                        <div class="card-meta">Disuasión · 45 min</div>
+                    </div>
+                    <div class="topic-card reveal">
+                        <div class="card-icon">🔑</div>
+                        <h3>Llaves Maestras</h3>
+                        <p>Planes de amaestramiento para comunidades y edificios corporativos.</p>
+                        <div class="card-meta">Gestión · A medida</div>
+                    </div>
+                    <div class="topic-card reveal">
+                        <div class="card-icon">📱</div>
+                        <h3>Cerraduras Smart</h3>
+                        <p>Integración de biometría y control de acceso vía smartphone.</p>
+                        <div class="card-meta">Tecnología · 2 horas</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SPLIT 1 -->
+        <section class="split-section">
+            <div class="container split-grid">
+                <div class="split-text reveal">
+                    <h2>La anatomía de una cerradura <em>vulnerable</em>.</h2>
+                    <p>El 80% de las cerraduras instaladas hoy en día pueden ser abiertas en menos de 20 segundos mediante la técnica del bumping o impresión. No es una exageración, es estadística forense.</p>
+                    <p>Nuestra auditoría de seguridad analiza los puntos débiles de tus accesos y propone escudos protectores y cilindros de perfil suizo que frustran cualquier ataque físico o técnico.</p>
+                </div>
+                <div class="split-visual"></div>
+            </div>
+        </section>
+
+        <!-- ARCHIVO / CASOS -->
+        <section id="casos" class="archive">
+            <div class="container">
+                <h2 class="section-title reveal">Intervenciones <em>recientes</em></h2>
+                <ul class="issue-list">
+                    <li class="issue-item reveal">
+                        <div class="issue-meta">#184 · AYER</div>
+                        <div class="issue-content">
+                            <h3>Blindaje de comercio en el centro</h3>
+                            <p>Instalación de persiana de seguridad autoblocante y doble cilindro Kaba Expert.</p>
+                        </div>
+                        <div class="issue-tag">Comercial</div>
+                    </li>
+                    <li class="issue-item reveal">
+                        <div class="issue-meta">#183 · HACE 3 DÍAS</div>
+                        <div class="issue-content">
+                            <h3>Apertura de caja fuerte homologada</h3>
+                            <p>Intervención técnica no destructiva por pérdida de código en dial mecánico.</p>
+                        </div>
+                        <div class="issue-tag">Cajas Fuertes</div>
+                    </li>
+                    <li class="issue-item reveal">
+                        <div class="issue-meta">#182 · HACE 1 SEMANA</div>
+                        <div class="issue-content">
+                            <h3>Amaestramiento para comunidad de vecinos</h3>
+                            <p>Una sola llave para áreas comunes, garaje y trasteros para 40 propietarios.</p>
+                        </div>
+                        <div class="issue-tag">Residencial</div>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- LEAD MAGNET -->
+        <section class="lead-magnet">
+            <div class="container lead-grid">
+                <div class="lead-visual reveal">
+                    <div class="book-3d">
+                        <div class="book-cover">
+                            <h4>Guía de Seguridad</h4>
+                            <div class="gold-line"></div>
+                            <p>20 Puntos Ciegos en tu Hogar</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="lead-text reveal">
+                    <h2>Audita tu propia <em>seguridad</em>.</h2>
+                    <p>Descarga nuestra guía técnica gratuita y descubre cómo los intrusos leen las debilidades de una fachada. Lenguaje claro, sin alarmismos.</p>
+                    <form class="inline-form" id="magnet-form">
+                        <input type="email" placeholder="Tu mejor email" required>
+                        <button type="submit" class="btn btn-primary">Obtener Guía</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- TESTIMONIOS -->
+        <section class="testimonials">
+            <div class="container">
+                <h2 class="section-title reveal">La confianza se <em>construye</em></h2>
+                <div class="grid-3">
+                    <div class="testimonial reveal">
+                        <p class="quote">"Perdí las llaves a las 3 AM. Llegaron en 15 minutos, abrieron la puerta sin un solo rasguño y cambiaron el bombín en el acto. Profesionales intachables."</p>
+                        <div class="author">
+                            <div class="avatar">MR</div>
+                            <div class="author-info">
+                                <strong>Martín R.</strong>
+                                <span>Cliente Residencial</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial reveal">
+                        <p class="quote">"Auditaron la seguridad de nuestras oficinas y descubrimos que nuestras cerraduras estaban obsoletas. La transición a llaves incopiables fue perfecta."</p>
+                        <div class="author">
+                            <div class="avatar">SA</div>
+                            <div class="author-info">
+                                <strong>Sofía A.</strong>
+                                <span>Directora de Operaciones</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial reveal">
+                        <p class="quote">"Es difícil encontrar artesanos que entiendan de mecanismos antiguos. Repararon la cerradura de hierro forjado de nuestra puerta centenaria con maestría."</p>
+                        <div class="author">
+                            <div class="avatar">HL</div>
+                            <div class="author-info">
+                                <strong>Héctor L.</strong>
+                                <span>Restaurador</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PRECIOS -->
+        <section id="precios" class="pricing">
+            <div class="container">
+                <h2 class="section-title text-center reveal">Transparencia en el <em>valor</em></h2>
+                <div class="pricing-grid">
+                    <div class="pricing-card reveal">
+                        <h3>Intervención Básica</h3>
+                        <div class="price">Desde 65€</div>
+                        <p class="pricing-desc">Soluciones rápidas para el día a día.</p>
+                        <ul class="features">
+                            <li>✓ Apertura de puerta simple</li>
+                            <li>✓ Extracción de llave partida</li>
+                            <li>✓ Cambio de bombín estándar</li>
+                            <li>— Escudo acorazado</li>
+                            <li>— Auditoría perimetral</li>
+                        </ul>
+                        <button class="btn btn-outline" onclick="document.getElementById('contacto').scrollIntoView()">Consultar</button>
+                    </div>
+                    <div class="pricing-card popular reveal">
+                        <div class="popular-badge">Más solicitado</div>
+                        <h3>Escudo Integral</h3>
+                        <div class="price">Desde 290€</div>
+                        <p class="pricing-desc">Protección de alto nivel certificada.</p>
+                        <ul class="features">
+                            <li>✓ Cilindro antibumping suizo</li>
+                            <li>✓ Escudo magnético protector</li>
+                            <li>✓ 5 llaves incopiables</li>
+                            <li>✓ Refuerzo de marco</li>
+                            <li>✓ Auditoría perimetral</li>
+                        </ul>
+                        <button class="btn btn-primary" onclick="document.getElementById('contacto').scrollIntoView()">Acorazar mi puerta</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ -->
+        <section id="faq" class="faq-section">
+            <div class="container">
+                <h2 class="section-title reveal">Preguntas <em>frecuentes</em></h2>
+                <div class="faq-container reveal">
+                    <div class="faq-item">
+                        <button class="faq-question">¿Rompen la puerta al hacer una apertura de emergencia? <span class="icon">+</span></button>
+                        <div class="faq-answer"><p>En el 95% de los casos utilizamos técnicas de ganzuado o impresión que no dañan ni la puerta ni la cerradura. Solo en casos extremos de bloqueos de alta seguridad recurrimos a métodos destructivos controlados (solo sobre el bombín).</p></div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question">¿Qué es el bumping y cómo me protejo? <span class="icon">+</span></button>
+                        <div class="faq-answer"><p>Es una técnica que usa una llave especial y percusión para alinear los pitones y abrir sin forzar. La única protección real es instalar un cilindro certificado como antibumping, que posee pines flotantes o regatas complejas imposibles de golpear.</p></div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question">¿Cuánto tardan en llegar para una urgencia? <span class="icon">+</span></button>
+                        <div class="faq-answer"><p>En el área metropolitana, nuestro tiempo de respuesta garantizado es de 15 a 25 minutos, las 24 horas del día, los 365 días del año.</p></div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question">¿Instalan cerraduras invisibles o inteligentes? <span class="icon">+</span></button>
+                        <div class="faq-answer"><p>Sí. Somos instaladores certificados de las principales marcas de cerrojos invisibles (RF) y cerraduras smart operadas por Bluetooth/Wi-Fi o teclado biométrico.</p></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FINAL CTA -->
+        <section id="contacto" class="cta-final text-center">
+            <div class="container reveal">
+                <h2>No dejes tu seguridad al <em>azar</em>.</h2>
+                <p>Escríbenos o llámanos ahora. Analizamos tu caso en el acto.</p>
+                <form class="inline-form" id="cta-form">
+                    <input type="tel" placeholder="Tu número de teléfono" required>
+                    <button type="submit" class="btn btn-primary">Llámenme Ya</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <div class="container footer-grid">
+            <div class="footer-col brand-col">
+                <div class="logo">
+                    <span class="logo-icon">🗝</span>
+                    <span class="logo-text">APEX</span>
+                </div>
+                <p>Artesanía en seguridad física y electrónica para mentes tranquilas.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Servicios</h4>
+                <ul>
+                    <li><a href="#">Urgencias 24h</a></li>
+                    <li><a href="#">Cilindros de Seguridad</a></li>
+                    <li><a href="#">Amaestramientos</a></li>
+                    <li><a href="#">Cajas Fuertes</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Empresa</h4>
+                <ul>
+                    <li><a href="#">Sobre nosotros</a></li>
+                    <li><a href="#">Certificaciones</a></li>
+                    <li><a href="#">Contacto</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <ul>
+                    <li><a href="#">Aviso Legal</a></li>
+                    <li><a href="#">Privacidad</a></li>
+                    <li><a href="#">Cookies</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom text-center">
+            <p>&copy; 2026 Cerrajería Apex. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- TOAST -->
+    <div id="toast" class="toast">
+        <span class="toast-icon">✓</span>
+        <span class="toast-message">Mensaje enviado correctamente.</span>
+    </div>
+
+</body>
+</html>
